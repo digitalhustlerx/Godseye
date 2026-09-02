@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Godseye Dashboard</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <aside>
+      <h1>Godseye</h1>
+      <button>Base Operator</button>
+      <button disabled>SEO Strategist</button>
+      <button disabled>Competitor Analyst</button>
+      <section class="panel">
+        <h2>License</h2>
+        <input id="license-key" aria-label="License key" placeholder="GS-...">
+        <button id="load-sites" type="button">Load sites</button>
+        <p id="site-status" class="status" role="status">Enter a license key to load connected sites.</p>
+      </section>
+    </aside>
+    <main>
+      <header>
+        <select id="site-select" aria-label="Site">
+          <option value="">No site selected</option>
+        </select>
+        <span>Local-first AI</span>
+      </header>
+      <section class="chat">
+        <div id="messages">
+          <div class="message assistant">Select a site, then ask Godseye to inspect or draft content.</div>
+        </div>
+      </section>
+      <form id="chat-form">
+        <input id="message-input" aria-label="Message" placeholder="Ask Godseye to work on your site">
+        <button type="submit">Send</button>
+      </form>
+    </main>
+    <script>
+      const API = "https://api.godseyes.digitalhustlerx.com";
+      const licenseInput = document.querySelector("#license-key");
+      const loadSites = document.querySelector("#load-sites");
+      const siteSelect = document.querySelector("#site-select");
+      const siteStatus = document.querySelector("#site-status");
+      const messages = document.querySelector("#messages");
+      const form = document.querySelector("#chat-form");
+      const input = document.querySelector("#message-input");
+      let conversationId = null;
+
+      function getSavedLicenseKey() {
+        try {
+          return window.localStorage.getItem("godseyeLicenseKey") || "";
+        } catch {
+          return "";
+        }
+      }
+
+      function saveLicenseKey(value) {
+        try {
+          window.localStorage.setItem("godseyeLicenseKey", value);
+        } catch {
+          // Some embedded/private browser contexts block storage. The form still works without persistence.
+        }
+      }
+
+      licenseInput.value = getSavedLicenseKey();
+
+      function addMessage(role, text) {
+        const item = document.createElement("div");
+        item.className = `message ${role}`;
+        item.textContent = text;
+        messages.appendChild(item);
+      }
+
+      function formatList(items, fields) {
+        if (!Array.isArray(items) || items.length === 0) return "No items found.";
+        return items.map((item, index) => {
+          const parts = fields
+            .map(([label, key]) => item[key] ? `${label}: ${item[key]}` : "")
+            .filter(Boolean)
+            .join(" | ");
+          return `${index + 1}. ${parts || JSON.stringify(item)}`;
+        }).join("\n");
+      }
+
+      function formatOperation(operation) {
+        const data = operation.data || {};
+        if (operation.type === "list_posts") {
+          return `${operation.detail}\n${formatList(data.posts, [["Title", "title"], ["Status", "status"], ["Link", "link"]])}`;
+        }
+        if (operation.type === "list_pages") {
+          return `${operation.detail}\n${formatList(data.pages, [["Title", "title"], ["Status", "status"], ["Link", "link"]])}`;
+        }
+        if (operation.type === "list_comments") {
+          return `${operation.detail}\n${formatList(data.comments, [["Author", "author"], ["Status", "status"], ["Content", "content"]])}`;
+        }
+        if (operation.type === "list_media") {
+          return `${operation.detail}\n${formatList(data.media, [["Title", "title"], ["Type", "mimeType"], ["URL", "url"]])}`;
+        }
+        if (operation.type === "list_taxonomy") {
+          const categories = formatList(data.categories, [["Category", "name"], ["Count", "count"]]);
+          const tags = formatList(data.tags, [["Tag", "name"], ["Count", "count"]]);
+          return `${operation.detail}\nCategories:\n${categories}\nTags:\n${tags}`;
+        }
+        if (operation.type === "plugin_status") {
+          return `${operation.detail}\n${formatList(data.plugins, [["Name", "name"], ["Status", "status"], ["Version", "version"]])}`;
+        }
+        return operation.detail;
+      }
+
+      function formatTaskResult(result) {
+        if (!result) return "Task complete.";
+        const details = (result.operations || []).map(formatOperation).join("\n\n");
+        return details ? `${result.message}\n\n${details}` : result.message;
+      }
+
+      async function api(path, options = {}) {
+        const response = await fetch(`${API}${path}`, {
+          headers: { "content-type": "application/json" },
+          ...options,
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(data.error || "Request failed");
+        return data;
+      }
+
+      loadSites.addEventListener("click", async () => {
+        try {
+          const licenseKey = licenseInput.value.trim();
+          saveLicenseKey(licenseKey);
+          loadSites.disabled = true;
+          siteStatus.textContent = "Loading connected sites...";
+          siteSelect.innerHTML = '<option value="">Loading...</option>';
+          const query = licenseKey ? `?licenseKey=${encodeURIComponent(licenseKey)}&active=true` : "?active=true";
+          const data = await api(`/api/sites${query}`);
+          const sites = data.sites || [];
+          siteSelect.innerHTML = sites.length ? "" : '<option value="">No sites found</option>';
+          sites.forEach((site) => {
+            const option = document.createElement("option");
+            option.value = site.id;
+            option.textContent = `${site.name} (${site.connectionStatus}, plugin ${site.pluginVersion || "unknown"})`;
+            siteSelect.appendChild(option);
+          });
+          siteStatus.textContent = sites.length
+            ? `Loaded ${sites.length} connected site${sites.length === 1 ? "" : "s"}.`
+            : "No connected site found for that license key.";
+        } catch (error) {
+          siteSelect.innerHTML = '<option value="">Load failed</option>';
+          siteStatus.textContent = `Load failed: ${error.message}`;
+        } finally {
+          loadSites.disabled = false;
+        }
+      });
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const siteId = siteSelect.value;
+        const prompt = input.value.trim();
+        if (!siteId || !prompt) return;
+        addMessage("user", prompt);
+        input.value = "";
+        const planned = await api("/api/tasks/plan", {
+          method: "POST",
+          body: JSON.stringify({ siteId, conversationId, prompt }),
+        });
+        conversationId = planned.conversationId;
+        const needsApproval = planned.task.plan.operations.some((operation) => operation.requiresApproval);
+        if (needsApproval && !confirm(`${planned.task.plan.summary}\n\nApprove execution?`)) {
+          await api(`/api/tasks/${planned.task.id}/reject`, { method: "POST" });
+          addMessage("assistant", "Task rejected.");
+          return;
+        }
+        const executed = await api(`/api/tasks/${planned.task.id}/approve`, { method: "POST" });
+        addMessage("assistant", formatTaskResult(executed.task.result));
+      });
+    </script>
+  </body>
+</html>

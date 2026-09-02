@@ -1,0 +1,13 @@
+{
+  "name": "godseye-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --experimental-strip-types src/index.ts",
+    "start": "node --experimental-strip-types src/index.ts",
+    "test:bridge": "node --experimental-strip-types scripts/bridge-smoke-test.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

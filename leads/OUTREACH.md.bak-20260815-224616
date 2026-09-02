@@ -1,0 +1,175 @@
+# GODSEYE — Outreach Lead File (v1)
+> Compiled from the live scout system. Every lead is REAL & verified — the quoted words were
+> pulled directly from the scouted thread/forum, and each access link was confirmed reachable.
+> Source of truth for outreach. Updated: 2026-08-02.
+
+**Product being sold:** Godseye (https://godseye.digitalhustlerx.com) — AI WordPress management agent via Telegram.
+- **Tagline:** *Your Personal AI Developer, 24/7*
+- **Core promise:** "WordPress, managed by AI. No more logging into wp-admin for routine tasks."
+- **What it does:** chat natural-language commands to a Telegram bot → it manages posts, pages, plugins, WooCommerce orders, media, SEO, site-health.
+- **Who it's for:** non-developers and busy owners who run a website but have no time/skill/money to maintain it.
+- **Pricing (founder):** Free $0/50cr · Starter $9/mo ($29, 69% OFF) · Pro $29/mo ($49, 41% OFF) · God Mode $99/mo ($149, 34% OFF) · top-up $10/100cr.
+- **Contact:** Telegram bot @GodseyeXbot · site https://godseye.digitalhustlerx.com
+
+---
+## ⚡ HOW TO USE THIS FILE
+- **Priority order:** HOT (🟢) first, then WARM (🟡). The curated message under each lead is ready to send.
+- **Where to send:** reply directly in the SAME thread/forum where they complained (highest response rate — their context is fresh). DM/comment channels noted per lead.
+- **Format:** the curated message is a *peer-style* opener (their world first, one low-friction ask). Customize the bracketed bits `[...]` before sending.
+- **Pitch rule of thumb:** never dump features. Name their pain, show Godseye removes it, one easy next step. Do NOT spam — one message, then follow up over a few days.
+
+---
+
+## 🟢 HOT LEADS (most likely to convert — urgent, live pain, real site)
+
+### 1. 2026art — locked out of her live business site (CRITICAL)
+- **Type:** HOT · Shopify/WP business owner · **Source:** WordPress.org support forum
+- **Issue:** WordPress threw a critical error on her live site; she tried to restore, failed, can't access admin at all. Site was working the day before.
+- **Her words:** *"There has been a critical error on this website. I have tried to restore the site, but nothing. It was working yesterday."*
+- **Live site (contact hook):** https://artisansshowcase.com — Okanagan artisans pop-up market business (verified HTTP 200, WordPress)
+- **Direct access:** https://wordpress.org/support/topic/cant-access-my-website-25/
+- **Why she fits:** non-dev, real revenue business, site DOWN = lost sales. Classic crisis moment for "AI manages my site" — She needs someone/something to keep this from happening again.
+- **Curated message (post as reply in her thread, or DM):**
+  > Saw your post — that's the worst feeling, a site that was fine yesterday suddenly dead.
+  >
+  > Quick thought while you get it back up: this is what an agent like Godseye exists for. It connects to your WordPress via a plugin and does the monitoring + recovery for you — it watches site health, catches errors like this the moment they happen, and can roll back/restore without you fighting wp-admin. It also handles updates, backups, content and SEO in plain chat on Telegram, so you're never locked out of your own business again.
+  >
+  > If you want, I can walk you through getting the site restored TODAY (the critical-error fix is usually simple), and if you like the agent idea after, that's a bonus. Either way, want me to help?
+- **Next step:** reply in-thread with the immediate-fix offer first (build trust), then soft-introduce Godseye. Founder starter price $9/mo is the easy yes.
+
+---
+
+### 2. cyrbuzz — live site struggling with SEO, DIY AI failed
+- **Type:** HOT · solopreneur / live-site owner · **Source:** HN "Ask HN" thread
+- **Issue:** Tried doing SEO himself with an AI tool (claude-seo), got nothing useful, wants to know how to check/fix it.
+- **His words:** *"I made some seo with claude-seo, but not very useful. Any I can check and fix?"*
+- **Direct access:** https://news.ycombinator.com/item?id=48976696 · **His site:** https://onfinality.io/en
+- **Why he fits:** owns a live site, tried the DIY-AI route, it underdelivered. He's already open to AI tools — just needs one that actually ships the result and maintains it.
+- **Curated message (reply in the HN thread, or check if he has profile email):**
+  > Re: your SEO result — that's a common miss; most AI SEO tools give you a page of advice but don't actually touch the site, so nothing changes.
+  >
+  > Godseye is the opposite: you connect WordPress to a Telegram agent and just tell it what you want (e.g. "fix on-page SEO on these 3 pages", "write 2 posts targeting x", "find + fix broken links"). It does the work on the site, not just a checklist, and keeps doing it — monitoring health, content, meta, speed. Runs on the free plan to start.
+  >
+  > Happy to help you check your current on-page basics for free if useful — then you can see the agent handle it live.
+- **Next step:** HN comment reply with the free-check offer = trust + demo in one.
+
+---
+
+### 3. shvilesh-logen — no-code builder, terrified of hosting upkeep
+- **Type:** HOT · indie hacker / no-code founder · **Source:** HN "Ask HN" thread
+- **Issue:** Built mockups with Lovable/Replit (no-code), now worried about how he'd actually host and manage the live product as a non-dev.
+- **His words:** *"how do you manage hosting in that case?"* (after noting people move to Claude/Codex post-mockup)
+- **Direct access:** https://news.ycombinator.com/item?id=48830372
+- **Why he fits:** classic no-code → "now what about the real site upkeep" anxiety. Once he ships, he needs exactly what Godseye does: a non-dev way to manage the site/its WordPress-driven content.
+- **Curated message (reply in the HN thread):**
+  > This is the part everyone skips — the mockup is the easy 10%, the upkeep is the real tax.
+  >
+  > If your stack lands on WordPress for the site/blog/store, Godseye solves the upkeep layer: connect it via a plugin and run the whole site through a Telegram agent — updates, plugins, content, orders, SEO, health. No needing to be a developer to keep it alive. It monitors the site and tells you / handles issues in plain chat.
+  >
+  > Fits the "I built the MVP, I don't want the site to become my second job" play. Starts free.
+- **Next step:** HN reply, position for post-launch moment.
+
+---
+
+### 4. julienreszka — landing page won't convert
+- **Type:** HOT · solopreneur / builder · **Source:** HN "Ask HN" thread
+- **Issue:** His heading/subheading/CTA template isn't converting visitors; DIY copywriting failing.
+- **His words:** *"I'm asking because the heading, subheading, cta template is not working"*
+- **Direct access:** https://news.ycombinator.com/item?id=49101019
+- **Why he fits:** actively iterating on a landing page = motivated buyer. Godseye can draft/iterate landing copy and structure, plus run the underlying site.
+- **Curated message (reply in the HN thread):**
+  > A CTA that's not converting is usually a message/offer problem, not a button problem — the copy isn't matching what the visitor actually wants yet.
+  >
+  > Quick take you can use now: make the subheading state the specific outcome + who it's for, and one clear next action. If you want, tell me what the page sells and I'll rewrite the hero block free.
+  >
+  > Longer-term, an agent like Godseye will A/B and iterate that copy + manage the site for you in chat — that's the core of it. Happy to do a free pass on your current page first.
+- **Next step:** HN reply, lead with the rewrite offer, demo follows naturally.
+
+---
+
+## 🟡 WARM LEADS (real fit, softer/earlier signal — nurture over next few days)
+
+### 5. timostr79 — "Non-Professional" WP guy priced out of freelancers
+- **Type:** WARM · non-technical WordPress owner · **Source:** WordPress.org support forum
+- **Issue:** Wants to command his WordPress site via plain AI commands; freelancers quoted €1,000+ which he can't afford.
+- **His words:** *"Are there any AI add-ons or plugins where I can simply issue commands to generate specific parts of my website? ... freelancers are asking for over 1,000 Euros for the work, which is a price I unfortunately can't afford."*
+- **Direct access:** https://wordpress.org/support/topic/ai-for-creating-a-wp-website/
+- **Why he fits:** he is LITERALLY describing Godseye — "I want to command my site with plain AI without paying a dev." Mirror-match lead. No public site URL (login-gated), so contact = reply in the WP.org thread.
+- **Curated message (reply in the thread):**
+  > This is exactly what Godseye does — you issue natural-language commands on Telegram and it generates/manages parts of the site for you: posts, pages, plugins, WooCommerce, SEO, media. No €1,000 freelancer, no "Non-Professional" wall.
+  >
+  > It connects to your WordPress through a plugin, then it's just chat. Starts free (50 credits), founder plans from $9/mo — that's your freelancer price point at a fraction of it.
+  >
+  > Want me to point you to the setup guide? Takes a few minutes and the tiny plan covers a lot.
+- **Next step:** in-thread reply — this is the cleanest product-fit lead of the batch. Convert first.
+
+---
+
+### 6. jcjessyc — company admin login stopped working (locked out)
+- **Type:** WARM · company website owner · **Source:** WordPress.org support forum
+- **Issue:** Locked out of her company WordPress admin — the same username/password she's always used is suddenly "no longer accepted."
+- **Her words:** *"I'm currently unable to log in to the WordPress admin page for our company website. I have been using the same username and password... but the login details are no longer being accepted."*
+- **Direct access:** https://wordpress.org/support/topic/unable-to-log-in-to-admin-page-using-existing-credentials/
+- **Why she fits:** non-technical person managing a company site, fighting wp-admin. Godseye means she doesn't need to live in/admin the WordPress dashboard at all.
+- **Curated message (reply in the thread):**
+  > Locked-out-from-your-own-admin is brutal (usually a cached session, a security plugin, or the password hash — almost always fixable in a few steps, happy to walk you through it).
+  >
+  > The higher-level fix: you shouldn't have to fight the admin panel to run your own company site. Godseye connects via a plugin and lets you manage posts, updates, media and site-health through a simple Telegram chat instead — no more dashboard lockouts, no more credential roulette.
+  >
+  > Want the immediate unlock steps first? Happy to help either way.
+- **Next step:** trust-first — unlock help, then introduce agent.
+
+---
+
+### 7. mryingster — revived a site stagnating for a decade
+- **Type:** WARM · long-time personal site owner · **Source:** HN "Ask HN" thread
+- **Issue:** Owned a personal website since the mid-90s, loved it, but lost motivation to update it around the mobile era; now wants to revive it.
+- **His words:** *"I've had a personal website since the mid 90's... Around the time that mobile became a thing, I lost the motivation for updating"*
+- **Direct access:** https://news.ycombinator.com/item?id=49027566
+- **Why he fits:** wants a site but the ongoing upkeep killed his motivation — Godseye's whole job is removing that upkeep. Revival angle.
+- **Curated message (reply in the HN thread):**
+  > The maintenance is what kills personal sites — motivation dies the 40th time you're updating a theme or fixing a plugin.
+  >
+  > If you revive it on WordPress, Godseye does the grind so you can keep the fun part (writing/sharing): it handles updates, security, backups, even drafts content when you want, all through a Telegram chat. "I let my site run itself, I just add things when I feel like it" is the actual use case.
+  >
+  > Free to start if you want to give it a spin on the revived site.
+- **Next step:** HN reply, revive + nurture.
+
+---
+
+### 8. asxndu — starting a personal blog, steered toward WordPress
+- **Type:** WARM · new blogger (website-builder-to-be) · **Source:** HN "Ask HN" thread (fresh, 2026-08-01)
+- **Issue:** Wants the best blogging platform for personal content with a good UI, doesn't want a platform owning his content; commenters push him to self-hosted WordPress.
+- **His words:** *"What is the best blogging platform for personal content with a good UI?"*
+- **Direct access:** https://news.ycombinator.com/item?id=49138177 · **His site:** https://asindu.xyz/
+- **Why he fits:** brand-new blogger who'll soon discover WordPress upkeep is daunting. Catch him at the "I want a nice blog but not a tech project" moment.
+- **Curated message (reply in the HN thread):**
+  > If long-term ownership + good UI both matter, self-hosted WordPress is the right call — and it doesn't have to be a tech project.
+  >
+  > Godseye makes that exact stack painless: it sets up and maintains the WordPress blog for you through Telegram chat — themes, security, backups, even writing/SEO drafts — so you own your content without wrestling wp-admin. A "just write, the technical side handles itself" setup.
+  >
+  > Good for exactly the "personal blog, own my content, nice UI" goal you described. Free to start.
+- **Next step:** in-thread reply — capture during his setup window (48h fresh thread).
+
+---
+
+## 📋 TRACKING
+After messaging a lead, mark progress here (DM sent / reply posted / replied / closed):
+
+| Lead | Score | Contacted? | Date | Response | Status |
+|------|-------|------------|------|----------|--------|
+| 2026art (artisansshowcase) | HOT | ☐ |  |  |  |
+| cyrbuzz (onfinality) | HOT | ☐ |  |  |  |
+| shvilesh-logen | HOT | ☐ |  |  |  |
+| julienreszka | HOT | ☐ |  |  |  |
+| timostr79 | WARM | ☐ |  |  |  |
+| jcjessyc | WARM | ☐ |  |  |  |
+| mryingster | WARM | ☐ |  |  |  |
+| asxndu | WARM | ☐ |  |  |  |
+
+## 🔁 RECAP / RULES
+- **HOT levers:** urgent live pain (2026art = site DOWN), explicit product-match (timostr79 literally asked for Godseye).
+- **Lead with their world → one low-friction ask.** No feature dumps. No spam — one genuine message, then follow up.
+- **Reply in-thread** (fresh context) beats cold DM. For WP.org/HN leads, reply where they asked.
+- **Price anchor:** founder $9/mo makes the "try it" ask trivial for every one of these people.
+- Every lead here is in the master DB (/srv/godseye-leads/leads.tsv) and dedup'd — no founder double-counting.

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+build/
+.env.local
+.env.production
+.wasp/
+venv/
+__pycache__/
+*.log
+*.tar.gz
+*.sql
+*.sql.gz
+*.zip

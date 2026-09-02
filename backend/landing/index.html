@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Godseye</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="mark">Godseye</p>
+        <h1>WordPress managed by conversation.</h1>
+        <p>Connect your site, chat in Telegram, approve the plan, and let Godseye handle the WordPress work.</p>
+        <form id="signup-form">
+          <input name="name" placeholder="Your name" aria-label="Name" required>
+          <input name="email" type="email" placeholder="you@example.com" aria-label="Email" required>
+          <button type="submit">Create starter license</button>
+        </form>
+        <pre id="signup-result" aria-live="polite"></pre>
+      </section>
+      <section class="grid">
+        <article><h2>Telegram first</h2><p>Normal messages become site tasks.</p></article>
+        <article><h2>Bridge plugin</h2><p>WordPress stays the execution target.</p></article>
+        <article><h2>Local AI</h2><p>Ollama-first routing keeps costs controlled.</p></article>
+        <article><h2>Agents soon</h2><p>SEO, competitor, brand, and ecommerce specialists.</p></article>
+      </section>
+    </main>
+    <script>
+      const form = document.querySelector("#signup-form");
+      const result = document.querySelector("#signup-result");
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        result.textContent = "Creating license...";
+        const body = Object.fromEntries(new FormData(form).entries());
+        const response = await fetch("https://api.godseyes.digitalhustlerx.com/api/signup", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(body),
+        });
+        const data = await response.json();
+        result.textContent = data.ok
+          ? `License: ${data.license.key}\nBackend URL: ${data.onboarding.backendUrl}`
+          : `Error: ${data.error || "Signup failed"}`;
+      });
+    </script>
+  </body>
+</html>

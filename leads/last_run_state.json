@@ -1,0 +1,6 @@
+{
+  "last_angle": "COMPLAINT SCOUT run 2026-08-23 (cron). Angle: refreshed WP.org all-topics feed + HN Algolia fallback. Qualified 5 leads surfaced today — lead pipeline extended from last scout run. All accessible sources scanned (WP.org support RRS, HN Algolia, Google News, StackExchange webmasters via API).",
+  "last_run_at": "2026-08-23T19:30:00Z",
+  "synthesizer_last_run_at": "2026-08-26T00:00:00Z",
+  "note": "Synthesizer run 2026-08-26: no new leads since last synthetic run on 2026-08-25 00:00Z. All leads.tsv entries through 2026-08-23 already deduped and delivered. Silent."
+}

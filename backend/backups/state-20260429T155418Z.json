@@ -1,0 +1,976 @@
+{
+  "customers": {
+    "21086184-4f44-4c78-ba0a-6d2e94f59f84": {
+      "id": "21086184-4f44-4c78-ba0a-6d2e94f59f84",
+      "name": "Demo User",
+      "email": "demo@godseye.local",
+      "createdAt": "2026-04-24T04:45:16.102Z"
+    },
+    "f1afc5d8-f87c-464f-975a-fe3756636b14": {
+      "id": "f1afc5d8-f87c-464f-975a-fe3756636b14",
+      "name": "Bridge Test",
+      "email": "bridge-test@godseye.local",
+      "createdAt": "2026-04-24T10:44:20.150Z"
+    },
+    "85ccc92b-8576-453f-a2b5-a776eff3f414": {
+      "id": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "name": "Digital Viking",
+      "email": "digital.viking@example.com",
+      "createdAt": "2026-04-25T02:23:41.547Z"
+    },
+    "167d7894-b9de-45eb-8879-d0d2fdba49b4": {
+      "id": "167d7894-b9de-45eb-8879-d0d2fdba49b4",
+      "name": "Bridge Test",
+      "email": "bridge-test@godseye.local",
+      "createdAt": "2026-04-27T08:18:51.219Z"
+    },
+    "ec9ceca4-daf2-4731-9d4c-74b0464a77da": {
+      "id": "ec9ceca4-daf2-4731-9d4c-74b0464a77da",
+      "name": "Bridge Test",
+      "email": "bridge-test@godseye.local",
+      "createdAt": "2026-04-29T05:15:53.568Z"
+    },
+    "81b10867-8136-410b-b8f9-4794553caf91": {
+      "id": "81b10867-8136-410b-b8f9-4794553caf91",
+      "name": "Signup Smoke",
+      "email": "signup-smoke@godseye.local",
+      "createdAt": "2026-04-29T05:16:03.541Z"
+    },
+    "79ffcf15-3a20-4933-8ba6-7058711f42f8": {
+      "id": "79ffcf15-3a20-4933-8ba6-7058711f42f8",
+      "name": "Zip Smoke",
+      "email": "zip-smoke@godseye.local",
+      "createdAt": "2026-04-29T05:16:35.943Z"
+    },
+    "979959fd-256a-4fb0-8672-561f27458574": {
+      "id": "979959fd-256a-4fb0-8672-561f27458574",
+      "name": "Bridge Test",
+      "email": "bridge-test@godseye.local",
+      "createdAt": "2026-04-29T05:16:46.125Z"
+    },
+    "8291c142-3274-4798-94db-f3f5c1b6dcf5": {
+      "id": "8291c142-3274-4798-94db-f3f5c1b6dcf5",
+      "name": "Bridge Test",
+      "email": "bridge-test@godseye.local",
+      "createdAt": "2026-04-29T15:52:26.018Z"
+    }
+  },
+  "licenses": {
+    "GS-2FBCEA85-8E8B69CA": {
+      "key": "GS-2FBCEA85-8E8B69CA",
+      "customerId": "21086184-4f44-4c78-ba0a-6d2e94f59f84",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-24T04:45:16.102Z",
+      "lastUsedAt": "2026-04-24T04:45:16.128Z"
+    },
+    "GS-E8361A47-48A2875E": {
+      "key": "GS-E8361A47-48A2875E",
+      "customerId": "f1afc5d8-f87c-464f-975a-fe3756636b14",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-24T10:44:20.152Z",
+      "lastUsedAt": "2026-04-24T10:44:20.173Z"
+    },
+    "GS-2CA70B15-2E0B9B5E": {
+      "key": "GS-2CA70B15-2E0B9B5E",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-25T02:23:41.548Z",
+      "lastUsedAt": "2026-04-29T05:40:58.512Z"
+    },
+    "GS-0A858145-330B0EC5": {
+      "key": "GS-0A858145-330B0EC5",
+      "customerId": "167d7894-b9de-45eb-8879-d0d2fdba49b4",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-27T08:18:51.227Z",
+      "lastUsedAt": "2026-04-27T08:18:51.268Z"
+    },
+    "GS-BD078030-DAA97D77": {
+      "key": "GS-BD078030-DAA97D77",
+      "customerId": "ec9ceca4-daf2-4731-9d4c-74b0464a77da",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-29T05:15:53.578Z",
+      "lastUsedAt": "2026-04-29T05:15:53.609Z"
+    },
+    "GS-CAAF6BA0-8E8CAD23": {
+      "key": "GS-CAAF6BA0-8E8CAD23",
+      "customerId": "81b10867-8136-410b-b8f9-4794553caf91",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-29T05:16:03.542Z",
+      "lastUsedAt": null
+    },
+    "GS-112370B6-DF33EDF1": {
+      "key": "GS-112370B6-DF33EDF1",
+      "customerId": "79ffcf15-3a20-4933-8ba6-7058711f42f8",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-29T05:16:35.945Z",
+      "lastUsedAt": null
+    },
+    "GS-559EECA8-06ED2240": {
+      "key": "GS-559EECA8-06ED2240",
+      "customerId": "979959fd-256a-4fb0-8672-561f27458574",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-29T05:16:46.126Z",
+      "lastUsedAt": "2026-04-29T05:16:46.151Z"
+    },
+    "GS-96076892-56AC0934": {
+      "key": "GS-96076892-56AC0934",
+      "customerId": "8291c142-3274-4798-94db-f3f5c1b6dcf5",
+      "plan": "starter",
+      "status": "active",
+      "createdAt": "2026-04-29T15:52:26.020Z",
+      "lastUsedAt": "2026-04-29T15:52:26.037Z"
+    }
+  },
+  "sites": {
+    "site_d59d743ded": {
+      "id": "site_d59d743ded",
+      "customerId": "21086184-4f44-4c78-ba0a-6d2e94f59f84",
+      "licenseKey": "GS-2FBCEA85-8E8B69CA",
+      "name": "Example WP",
+      "url": "https://example.com",
+      "pluginVersion": "0.1.0",
+      "wpVersion": "6.5",
+      "backendSecret": "gst_386b7246eb67f4b6c5314597216b0b0f",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-24T04:45:16.130Z",
+      "updatedAt": "2026-04-24T04:45:16.149Z",
+      "lastVerifiedAt": "2026-04-24T04:45:16.138Z",
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": true,
+        "seo": true,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      },
+      "bridgeUrl": "https://example.com/wp-json/godseye/v1",
+      "lastBridgeCheckAt": null,
+      "lastBridgeError": null
+    },
+    "site_282451bdeb": {
+      "id": "site_282451bdeb",
+      "customerId": "f1afc5d8-f87c-464f-975a-fe3756636b14",
+      "licenseKey": "GS-E8361A47-48A2875E",
+      "name": "Mock WordPress",
+      "url": "https://mock.test",
+      "bridgeUrl": "http://localhost:9977/wp-json/godseye/v1",
+      "pluginVersion": "0.1.0",
+      "wpVersion": "6.5",
+      "backendSecret": "gst_a3acea319a3e4cecf18f6fe43794c154",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-24T10:44:20.173Z",
+      "updatedAt": "2026-04-24T10:44:20.296Z",
+      "lastVerifiedAt": "2026-04-24T10:44:20.182Z",
+      "lastBridgeCheckAt": "2026-04-24T10:44:20.296Z",
+      "lastBridgeError": null,
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": false,
+        "seo": false,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      }
+    },
+    "site_bbce1dbf21": {
+      "id": "site_bbce1dbf21",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "licenseKey": "GS-2CA70B15-2E0B9B5E",
+      "name": "Digital",
+      "url": "https://digital.digitalhustlerx.com",
+      "bridgeUrl": "https://digital.digitalhustlerx.com/wp-json/godseye/v1",
+      "pluginVersion": "0.1.0",
+      "wpVersion": "6.9.4",
+      "backendSecret": "gst_64032b0b83415c36caa05b69aa4f0dd9",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-25T02:26:02.778Z",
+      "updatedAt": "2026-04-29T05:47:54.048Z",
+      "lastVerifiedAt": "2026-04-25T02:26:03.511Z",
+      "lastBridgeCheckAt": "2026-04-29T05:47:54.048Z",
+      "lastBridgeError": "One or more bridge operations failed.",
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": false,
+        "seo": false,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      }
+    },
+    "site_e2103d3379": {
+      "id": "site_e2103d3379",
+      "customerId": "167d7894-b9de-45eb-8879-d0d2fdba49b4",
+      "licenseKey": "GS-0A858145-330B0EC5",
+      "name": "Mock WordPress",
+      "url": "https://mock.test",
+      "bridgeUrl": "http://localhost:9977/wp-json/godseye/v1",
+      "pluginVersion": "0.1.0",
+      "wpVersion": "6.5",
+      "backendSecret": "gst_814216585d504d496760ac9322e3b728",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-27T08:18:51.268Z",
+      "updatedAt": "2026-04-27T08:18:51.744Z",
+      "lastVerifiedAt": "2026-04-27T08:18:51.282Z",
+      "lastBridgeCheckAt": "2026-04-27T08:18:51.744Z",
+      "lastBridgeError": null,
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": false,
+        "seo": false,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      }
+    },
+    "site_d82a5aacff": {
+      "id": "site_d82a5aacff",
+      "customerId": "ec9ceca4-daf2-4731-9d4c-74b0464a77da",
+      "licenseKey": "GS-BD078030-DAA97D77",
+      "name": "Mock WordPress",
+      "url": "https://mock.test",
+      "bridgeUrl": "http://localhost:9977/wp-json/godseye/v1",
+      "pluginVersion": "0.1.0",
+      "wpVersion": "6.5",
+      "backendSecret": "gst_f21f52cab4160d5760995edc00a2bd26",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-29T05:15:53.613Z",
+      "updatedAt": "2026-04-29T05:15:53.847Z",
+      "lastVerifiedAt": "2026-04-29T05:15:53.625Z",
+      "lastBridgeCheckAt": "2026-04-29T05:15:53.847Z",
+      "lastBridgeError": null,
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": false,
+        "seo": false,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      }
+    },
+    "site_2c43c01c5c": {
+      "id": "site_2c43c01c5c",
+      "customerId": "979959fd-256a-4fb0-8672-561f27458574",
+      "licenseKey": "GS-559EECA8-06ED2240",
+      "name": "Mock WordPress",
+      "url": "https://mock.test",
+      "bridgeUrl": "http://localhost:9977/wp-json/godseye/v1",
+      "pluginVersion": "0.1.0",
+      "wpVersion": "6.5",
+      "backendSecret": "gst_f7e2f417919a7a5ed6bd89c09a9fb1e4",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-29T05:16:46.151Z",
+      "updatedAt": "2026-04-29T05:16:46.249Z",
+      "lastVerifiedAt": "2026-04-29T05:16:46.159Z",
+      "lastBridgeCheckAt": "2026-04-29T05:16:46.249Z",
+      "lastBridgeError": null,
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": false,
+        "seo": false,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      }
+    },
+    "site_f5f1741c8a": {
+      "id": "site_f5f1741c8a",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "licenseKey": "GS-2CA70B15-2E0B9B5E",
+      "name": "Digital",
+      "url": "https://digital.digitalhustlerx.com",
+      "bridgeUrl": "https://digital.digitalhustlerx.com/wp-json/godseye/v1",
+      "pluginVersion": "0.2.0",
+      "wpVersion": "6.9.4",
+      "backendSecret": "gst_3c0a3183d24025a0bb5a95b6c020253c",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-29T05:40:58.519Z",
+      "updatedAt": "2026-04-29T15:53:14.177Z",
+      "lastVerifiedAt": "2026-04-29T05:40:58.868Z",
+      "lastBridgeCheckAt": "2026-04-29T15:53:14.177Z",
+      "lastBridgeError": null,
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": false,
+        "seo": false,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      }
+    },
+    "site_d908080989": {
+      "id": "site_d908080989",
+      "customerId": "8291c142-3274-4798-94db-f3f5c1b6dcf5",
+      "licenseKey": "GS-96076892-56AC0934",
+      "name": "Mock WordPress",
+      "url": "https://mock.test",
+      "bridgeUrl": "http://localhost:9977/wp-json/godseye/v1",
+      "pluginVersion": "0.1.0",
+      "wpVersion": "6.5",
+      "backendSecret": "gst_b40ae07f1a8f46c4201f8901964a952a",
+      "connectionStatus": "verified",
+      "createdAt": "2026-04-29T15:52:26.039Z",
+      "updatedAt": "2026-04-29T15:52:26.154Z",
+      "lastVerifiedAt": "2026-04-29T15:52:26.050Z",
+      "lastBridgeCheckAt": "2026-04-29T15:52:26.154Z",
+      "lastBridgeError": null,
+      "capabilities": {
+        "content": true,
+        "media": true,
+        "comments": true,
+        "taxonomy": true,
+        "users": false,
+        "woocommerce": false,
+        "seo": false,
+        "plugins": false,
+        "themes": false,
+        "cache": false,
+        "cron": false,
+        "options": false
+      }
+    }
+  },
+  "conversations": {
+    "conv_bd4022bc83": {
+      "id": "conv_bd4022bc83",
+      "customerId": "21086184-4f44-4c78-ba0a-6d2e94f59f84",
+      "siteId": "site_d59d743ded",
+      "channel": "telegram",
+      "title": "Telegram demo",
+      "createdAt": "2026-04-24T04:45:16.160Z",
+      "updatedAt": "2026-04-24T04:45:16.184Z",
+      "messages": [
+        {
+          "id": "msg_0c116716ad",
+          "conversationId": "conv_bd4022bc83",
+          "role": "user",
+          "content": "Write a draft post about Godseye for WordPress owners",
+          "createdAt": "2026-04-24T04:45:16.170Z"
+        },
+        {
+          "id": "msg_1f4a5060e0",
+          "conversationId": "conv_bd4022bc83",
+          "role": "assistant",
+          "content": "Plan execution simulated successfully.",
+          "createdAt": "2026-04-24T04:45:16.183Z"
+        }
+      ]
+    },
+    "conv_4124e7ac6e": {
+      "id": "conv_4124e7ac6e",
+      "customerId": "f1afc5d8-f87c-464f-975a-fe3756636b14",
+      "siteId": "site_282451bdeb",
+      "channel": "api",
+      "title": "Godseye conversation",
+      "createdAt": "2026-04-24T10:44:20.194Z",
+      "updatedAt": "2026-04-24T10:44:20.297Z",
+      "messages": [
+        {
+          "id": "msg_2a385aca53",
+          "conversationId": "conv_4124e7ac6e",
+          "role": "user",
+          "content": "Write a draft post about Godseye",
+          "createdAt": "2026-04-24T10:44:20.206Z"
+        },
+        {
+          "id": "msg_c54120dd0f",
+          "conversationId": "conv_4124e7ac6e",
+          "role": "assistant",
+          "content": "Plan executed through the WordPress bridge.",
+          "createdAt": "2026-04-24T10:44:20.297Z"
+        }
+      ]
+    },
+    "conv_79f828ccca": {
+      "id": "conv_79f828ccca",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "siteId": "site_bbce1dbf21",
+      "channel": "api",
+      "title": "Godseye conversation",
+      "createdAt": "2026-04-25T02:28:19.333Z",
+      "updatedAt": "2026-04-25T02:28:30.198Z",
+      "messages": [
+        {
+          "id": "msg_0fba699031",
+          "conversationId": "conv_79f828ccca",
+          "role": "user",
+          "content": "Show me the current site status and list the latest posts",
+          "createdAt": "2026-04-25T02:28:19.339Z"
+        },
+        {
+          "id": "msg_1cd77e5a16",
+          "conversationId": "conv_79f828ccca",
+          "role": "assistant",
+          "content": "Plan executed through the WordPress bridge.",
+          "createdAt": "2026-04-25T02:28:30.198Z"
+        }
+      ]
+    },
+    "conv_26b8e35721": {
+      "id": "conv_26b8e35721",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "siteId": "site_bbce1dbf21",
+      "channel": "api",
+      "title": "Godseye conversation",
+      "createdAt": "2026-04-25T02:28:35.180Z",
+      "updatedAt": "2026-04-25T02:28:40.210Z",
+      "messages": [
+        {
+          "id": "msg_1c586333b3",
+          "conversationId": "conv_26b8e35721",
+          "role": "user",
+          "content": "Create a draft post titled Godseye live test with a short paragraph about the platform.",
+          "createdAt": "2026-04-25T02:28:35.191Z"
+        },
+        {
+          "id": "msg_12819317e5",
+          "conversationId": "conv_26b8e35721",
+          "role": "assistant",
+          "content": "Plan executed through the WordPress bridge.",
+          "createdAt": "2026-04-25T02:28:40.210Z"
+        }
+      ]
+    },
+    "conv_905765ca9b": {
+      "id": "conv_905765ca9b",
+      "customerId": "167d7894-b9de-45eb-8879-d0d2fdba49b4",
+      "siteId": "site_e2103d3379",
+      "channel": "api",
+      "title": "Godseye conversation",
+      "createdAt": "2026-04-27T08:18:51.301Z",
+      "updatedAt": "2026-04-27T08:18:51.752Z",
+      "messages": [
+        {
+          "id": "msg_4469ccd286",
+          "conversationId": "conv_905765ca9b",
+          "role": "user",
+          "content": "Write a draft post about Godseye",
+          "createdAt": "2026-04-27T08:18:51.326Z"
+        },
+        {
+          "id": "msg_388c7b9601",
+          "conversationId": "conv_905765ca9b",
+          "role": "assistant",
+          "content": "Plan executed through the WordPress bridge.",
+          "createdAt": "2026-04-27T08:18:51.752Z"
+        }
+      ]
+    },
+    "conv_48626eae52": {
+      "id": "conv_48626eae52",
+      "customerId": "ec9ceca4-daf2-4731-9d4c-74b0464a77da",
+      "siteId": "site_d82a5aacff",
+      "channel": "api",
+      "title": "Godseye conversation",
+      "createdAt": "2026-04-29T05:15:53.634Z",
+      "updatedAt": "2026-04-29T05:15:53.848Z",
+      "messages": [
+        {
+          "id": "msg_a12e0da529",
+          "conversationId": "conv_48626eae52",
+          "role": "user",
+          "content": "Write a draft post about Godseye",
+          "createdAt": "2026-04-29T05:15:53.641Z"
+        },
+        {
+          "id": "msg_640d869157",
+          "conversationId": "conv_48626eae52",
+          "role": "assistant",
+          "content": "Plan executed through the WordPress bridge.",
+          "createdAt": "2026-04-29T05:15:53.848Z"
+        }
+      ]
+    },
+    "conv_96ad9b73f7": {
+      "id": "conv_96ad9b73f7",
+      "customerId": "979959fd-256a-4fb0-8672-561f27458574",
+      "siteId": "site_2c43c01c5c",
+      "channel": "api",
+      "title": "Godseye conversation",
+      "createdAt": "2026-04-29T05:16:46.167Z",
+      "updatedAt": "2026-04-29T05:16:46.251Z",
+      "messages": [
+        {
+          "id": "msg_e338e10e87",
+          "conversationId": "conv_96ad9b73f7",
+          "role": "user",
+          "content": "Write a draft post about Godseye",
+          "createdAt": "2026-04-29T05:16:46.179Z"
+        },
+        {
+          "id": "msg_8a9c2a87f3",
+          "conversationId": "conv_96ad9b73f7",
+          "role": "assistant",
+          "content": "Plan executed through the WordPress bridge.",
+          "createdAt": "2026-04-29T05:16:46.251Z"
+        }
+      ]
+    },
+    "conv_1776c71cc1": {
+      "id": "conv_1776c71cc1",
+      "customerId": "8291c142-3274-4798-94db-f3f5c1b6dcf5",
+      "siteId": "site_d908080989",
+      "channel": "api",
+      "title": "Godseye conversation",
+      "createdAt": "2026-04-29T15:52:26.065Z",
+      "updatedAt": "2026-04-29T15:52:26.155Z",
+      "messages": [
+        {
+          "id": "msg_82f6c026cd",
+          "conversationId": "conv_1776c71cc1",
+          "role": "user",
+          "content": "Write a draft post about Godseye",
+          "createdAt": "2026-04-29T15:52:26.074Z"
+        },
+        {
+          "id": "msg_884ced6c14",
+          "conversationId": "conv_1776c71cc1",
+          "role": "assistant",
+          "content": "Plan executed through the WordPress bridge.",
+          "createdAt": "2026-04-29T15:52:26.155Z"
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "task_4033ce385d": {
+      "id": "task_4033ce385d",
+      "customerId": "21086184-4f44-4c78-ba0a-6d2e94f59f84",
+      "siteId": "site_d59d743ded",
+      "conversationId": "conv_bd4022bc83",
+      "prompt": "Write a draft post about Godseye for WordPress owners",
+      "status": "executed",
+      "plan": {
+        "summary": "Create a draft WordPress post from the request.",
+        "risk": "medium",
+        "provider": "ollama",
+        "model": "qwen2.5:7b",
+        "operations": [
+          {
+            "type": "create_post",
+            "title": "Create draft post",
+            "requiresApproval": true,
+            "arguments": {
+              "title": "Godseye draft",
+              "content": "Write a draft post about Godseye for WordPress owners",
+              "status": "draft"
+            }
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan execution simulated successfully.",
+        "operations": [
+          {
+            "type": "create_post",
+            "status": "simulated",
+            "detail": "Would create a draft post on https://example.com."
+          }
+        ]
+      },
+      "createdAt": "2026-04-24T04:45:16.172Z",
+      "updatedAt": "2026-04-24T04:45:16.180Z"
+    },
+    "task_3e9d1a37a0": {
+      "id": "task_3e9d1a37a0",
+      "customerId": "f1afc5d8-f87c-464f-975a-fe3756636b14",
+      "siteId": "site_282451bdeb",
+      "conversationId": "conv_4124e7ac6e",
+      "prompt": "Write a draft post about Godseye",
+      "status": "executed",
+      "plan": {
+        "summary": "Create a draft WordPress post from the request.",
+        "risk": "medium",
+        "provider": "ollama",
+        "model": "qwen2.5:7b",
+        "operations": [
+          {
+            "type": "create_post",
+            "title": "Create draft post",
+            "requiresApproval": true,
+            "arguments": {
+              "title": "Godseye draft",
+              "content": "Write a draft post about Godseye",
+              "status": "draft"
+            }
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan executed through the WordPress bridge.",
+        "operations": [
+          {
+            "type": "create_post",
+            "status": "executed",
+            "detail": "Created draft post #22."
+          }
+        ]
+      },
+      "createdAt": "2026-04-24T10:44:20.207Z",
+      "updatedAt": "2026-04-24T10:44:20.295Z"
+    },
+    "task_2f4af187d4": {
+      "id": "task_2f4af187d4",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "siteId": "site_bbce1dbf21",
+      "conversationId": "conv_79f828ccca",
+      "prompt": "Show me the current site status and list the latest posts",
+      "status": "executed",
+      "plan": {
+        "summary": "List WordPress posts for the active site.",
+        "risk": "low",
+        "provider": "ollama",
+        "model": "llama3.2:3b",
+        "operations": [
+          {
+            "type": "list_posts",
+            "title": "List posts",
+            "requiresApproval": false,
+            "arguments": {}
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan executed through the WordPress bridge.",
+        "operations": [
+          {
+            "type": "list_posts",
+            "status": "executed",
+            "detail": "Listed 1 posts."
+          }
+        ]
+      },
+      "createdAt": "2026-04-25T02:28:19.347Z",
+      "updatedAt": "2026-04-25T02:28:30.192Z"
+    },
+    "task_87c20904cf": {
+      "id": "task_87c20904cf",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "siteId": "site_bbce1dbf21",
+      "conversationId": "conv_26b8e35721",
+      "prompt": "Create a draft post titled Godseye live test with a short paragraph about the platform.",
+      "status": "executed",
+      "plan": {
+        "summary": "Create a draft WordPress post from the request.",
+        "risk": "medium",
+        "provider": "ollama",
+        "model": "qwen2.5:7b",
+        "operations": [
+          {
+            "type": "create_post",
+            "title": "Create draft post",
+            "requiresApproval": true,
+            "arguments": {
+              "title": "Godseye draft",
+              "content": "Create a draft post titled Godseye live test with a short paragraph about the platform.",
+              "status": "draft"
+            }
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan executed through the WordPress bridge.",
+        "operations": [
+          {
+            "type": "create_post",
+            "status": "executed",
+            "detail": "Created draft post #52."
+          }
+        ]
+      },
+      "createdAt": "2026-04-25T02:28:35.387Z",
+      "updatedAt": "2026-04-25T02:28:40.206Z"
+    },
+    "task_0071478b37": {
+      "id": "task_0071478b37",
+      "customerId": "167d7894-b9de-45eb-8879-d0d2fdba49b4",
+      "siteId": "site_e2103d3379",
+      "conversationId": "conv_905765ca9b",
+      "prompt": "Write a draft post about Godseye",
+      "status": "executed",
+      "plan": {
+        "summary": "Create a draft WordPress post from the request.",
+        "risk": "medium",
+        "provider": "ollama",
+        "model": "qwen2.5:7b",
+        "operations": [
+          {
+            "type": "create_post",
+            "title": "Create draft post",
+            "requiresApproval": true,
+            "arguments": {
+              "title": "Godseye draft",
+              "content": "Write a draft post about Godseye",
+              "status": "draft"
+            }
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan executed through the WordPress bridge.",
+        "operations": [
+          {
+            "type": "create_post",
+            "status": "executed",
+            "detail": "Created draft post #22."
+          }
+        ]
+      },
+      "createdAt": "2026-04-27T08:18:51.329Z",
+      "updatedAt": "2026-04-27T08:18:51.743Z"
+    },
+    "task_6c66f22ce3": {
+      "id": "task_6c66f22ce3",
+      "customerId": "ec9ceca4-daf2-4731-9d4c-74b0464a77da",
+      "siteId": "site_d82a5aacff",
+      "conversationId": "conv_48626eae52",
+      "prompt": "Write a draft post about Godseye",
+      "status": "executed",
+      "plan": {
+        "summary": "Create a draft WordPress post from the request.",
+        "risk": "medium",
+        "provider": "ollama",
+        "model": "qwen2.5:7b",
+        "operations": [
+          {
+            "type": "create_post",
+            "title": "Create draft post",
+            "requiresApproval": true,
+            "arguments": {
+              "title": "Godseye draft",
+              "content": "Write a draft post about Godseye",
+              "status": "draft"
+            }
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan executed through the WordPress bridge.",
+        "operations": [
+          {
+            "type": "create_post",
+            "status": "executed",
+            "detail": "Created draft post #22."
+          }
+        ]
+      },
+      "createdAt": "2026-04-29T05:15:53.647Z",
+      "updatedAt": "2026-04-29T05:15:53.845Z"
+    },
+    "task_34f34678f8": {
+      "id": "task_34f34678f8",
+      "customerId": "979959fd-256a-4fb0-8672-561f27458574",
+      "siteId": "site_2c43c01c5c",
+      "conversationId": "conv_96ad9b73f7",
+      "prompt": "Write a draft post about Godseye",
+      "status": "executed",
+      "plan": {
+        "summary": "Create a draft WordPress post from the request.",
+        "risk": "medium",
+        "provider": "ollama",
+        "model": "qwen2.5:7b",
+        "operations": [
+          {
+            "type": "create_post",
+            "title": "Create draft post",
+            "requiresApproval": true,
+            "arguments": {
+              "title": "Godseye draft",
+              "content": "Write a draft post about Godseye",
+              "status": "draft"
+            }
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan executed through the WordPress bridge.",
+        "operations": [
+          {
+            "type": "create_post",
+            "status": "executed",
+            "detail": "Created draft post #22."
+          }
+        ]
+      },
+      "createdAt": "2026-04-29T05:16:46.180Z",
+      "updatedAt": "2026-04-29T05:16:46.248Z"
+    },
+    "task_ef34998206": {
+      "id": "task_ef34998206",
+      "customerId": "8291c142-3274-4798-94db-f3f5c1b6dcf5",
+      "siteId": "site_d908080989",
+      "conversationId": "conv_1776c71cc1",
+      "prompt": "Write a draft post about Godseye",
+      "status": "executed",
+      "plan": {
+        "summary": "Create a draft WordPress post from the request.",
+        "risk": "medium",
+        "provider": "ollama",
+        "model": "qwen2.5:7b",
+        "operations": [
+          {
+            "type": "create_post",
+            "title": "Create draft post",
+            "requiresApproval": true,
+            "arguments": {
+              "title": "Godseye draft",
+              "content": "Write a draft post about Godseye",
+              "status": "draft"
+            }
+          }
+        ]
+      },
+      "result": {
+        "ok": true,
+        "message": "Plan executed through the WordPress bridge.",
+        "operations": [
+          {
+            "type": "create_post",
+            "status": "executed",
+            "detail": "Created draft post #22."
+          }
+        ]
+      },
+      "createdAt": "2026-04-29T15:52:26.076Z",
+      "updatedAt": "2026-04-29T15:52:26.153Z"
+    }
+  },
+  "usage": {
+    "use_9af3b97c42": {
+      "id": "use_9af3b97c42",
+      "createdAt": "2026-04-24T04:45:16.173Z",
+      "customerId": "21086184-4f44-4c78-ba0a-6d2e94f59f84",
+      "taskId": "task_4033ce385d",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "estimatedTokens": 314,
+      "estimatedCostUsd": 0
+    },
+    "use_467a1589d6": {
+      "id": "use_467a1589d6",
+      "createdAt": "2026-04-24T10:44:20.207Z",
+      "customerId": "f1afc5d8-f87c-464f-975a-fe3756636b14",
+      "taskId": "task_3e9d1a37a0",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "estimatedTokens": 308,
+      "estimatedCostUsd": 0
+    },
+    "use_bace758e6c": {
+      "id": "use_bace758e6c",
+      "createdAt": "2026-04-25T02:28:19.355Z",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "taskId": "task_2f4af187d4",
+      "provider": "ollama",
+      "model": "llama3.2:3b",
+      "estimatedTokens": 315,
+      "estimatedCostUsd": 0
+    },
+    "use_dd5b34517d": {
+      "id": "use_dd5b34517d",
+      "createdAt": "2026-04-25T02:28:35.390Z",
+      "customerId": "85ccc92b-8576-453f-a2b5-a776eff3f414",
+      "taskId": "task_87c20904cf",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "estimatedTokens": 322,
+      "estimatedCostUsd": 0
+    },
+    "use_e71e4a4703": {
+      "id": "use_e71e4a4703",
+      "createdAt": "2026-04-27T08:18:51.330Z",
+      "customerId": "167d7894-b9de-45eb-8879-d0d2fdba49b4",
+      "taskId": "task_0071478b37",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "estimatedTokens": 308,
+      "estimatedCostUsd": 0
+    },
+    "use_880d256ed2": {
+      "id": "use_880d256ed2",
+      "createdAt": "2026-04-29T05:15:53.649Z",
+      "customerId": "ec9ceca4-daf2-4731-9d4c-74b0464a77da",
+      "taskId": "task_6c66f22ce3",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "estimatedTokens": 308,
+      "estimatedCostUsd": 0
+    },
+    "use_f8dd0c8010": {
+      "id": "use_f8dd0c8010",
+      "createdAt": "2026-04-29T05:16:46.189Z",
+      "customerId": "979959fd-256a-4fb0-8672-561f27458574",
+      "taskId": "task_34f34678f8",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "estimatedTokens": 308,
+      "estimatedCostUsd": 0
+    },
+    "use_fa5301c5f8": {
+      "id": "use_fa5301c5f8",
+      "createdAt": "2026-04-29T15:52:26.084Z",
+      "customerId": "8291c142-3274-4798-94db-f3f5c1b6dcf5",
+      "taskId": "task_ef34998206",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "estimatedTokens": 308,
+      "estimatedCostUsd": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+services:
+  backend:
+    image: node:22
+    working_dir: /app/backend
+    command: npm start
+    ports:
+      - "8787:8787"
+    volumes:
+      - ..:/app
+    environment:
+      PORT: "8787"
+      GODSEYE_SMALL_MODEL: llama3.2:3b
+      GODSEYE_DEFAULT_MODEL: qwen2.5:7b
+      ENABLE_PREMIUM_FALLBACK: "false"
+

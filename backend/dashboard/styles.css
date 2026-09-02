@@ -1,0 +1,110 @@
+:root {
+  font-family: "Aptos", "Segoe UI", sans-serif;
+  color: #20231f;
+  background: #ece7dd;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  margin: 0;
+}
+
+aside {
+  border-right: 1px solid #d2c8b8;
+  padding: 18px;
+  background: #f7f2e8;
+}
+
+button,
+input,
+select {
+  border: 1px solid #c9beac;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+aside button {
+  width: 100%;
+  display: block;
+  margin: 8px 0;
+  text-align: left;
+}
+
+.panel {
+  margin-top: 24px;
+  display: grid;
+  gap: 8px;
+}
+
+.panel h2 {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.panel input,
+.panel button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.status {
+  margin: 0;
+  color: #686256;
+  font-size: 0.84rem;
+  line-height: 1.35;
+}
+
+main {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+header,
+form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #d2c8b8;
+}
+
+form {
+  border-top: 1px solid #d2c8b8;
+  border-bottom: 0;
+}
+
+input {
+  flex: 1;
+}
+
+.chat {
+  padding: 20px;
+  overflow: auto;
+}
+
+.message {
+  max-width: 720px;
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #fffaf0;
+}
+
+.user {
+  margin-left: auto;
+  background: #d8e3d3;
+}
+
+@media (max-width: 760px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+
+  aside {
+    border-right: 0;
+    border-bottom: 1px solid #d2c8b8;
+  }
+}
